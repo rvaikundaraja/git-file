@@ -1,0 +1,20 @@
+.Parent {
+    background-color: black;
+    padding: 20px;
+    display: grid;
+    gap: 10px;
+   
+    grid-template-columns: repeat(4,1fr);
+
+}
+
+.Child {
+    background-color: rgb(114, 124, 124);
+    width: 200px;
+    height: 200px;
+    border: 1px solid rgb(53, 46, 46);
+    /* margin-bottom: 20px; */
+    text-align: center;
+    font-size: 30px;
+
+}
